@@ -1,0 +1,35 @@
+{
+  "fever": {
+    "n": 500,
+    "accuracy": 0.894,
+    "macro_f1": 0.8704,
+    "no_verdict_rate": 0.0,
+    "not_enough_info_rate": 0.238,
+    "rationales_with_quote": 381,
+    "quote_found": 1.0,
+    "verb_agreement": 1.0
+  },
+  "isot_original": {
+    "n": 1000,
+    "accuracy": 0.99,
+    "macro_f1": 0.99,
+    "no_verdict_rate": 0.0,
+    "not_enough_info_rate": 0.0
+  },
+  "isot_no_cues": {
+    "n": 1000,
+    "accuracy": 0.988,
+    "macro_f1": 0.988,
+    "no_verdict_rate": 0.0,
+    "not_enough_info_rate": 0.0
+  },
+  "isot_no_style": {
+    "n": 1000,
+    "accuracy": 0.937,
+    "macro_f1": 0.9368,
+    "no_verdict_rate": 0.0,
+    "not_enough_info_rate": 0.0
+  },
+  "isot_accuracy_drop_original_to_no_cues": 0.002,
+  "isot_accuracy_drop_original_to_no_style": 0.053
+}

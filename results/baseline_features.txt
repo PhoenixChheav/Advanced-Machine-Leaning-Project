@@ -1,0 +1,2 @@
+REAL: reuters, said, washington reuters, said on, washington, on wednesday, reuters the, on tuesday, said in, president donald, on thursday, said the, on, on friday, on monday, he said, reuters president, wednesday, tuesday, minister, republican, thursday, told reuters, nov, its
+FAKE: via, video, read more, image, featured image, featured, just, read, this, image via, you, gop, watch, us, president trump, america, obama, com, hillary, getty, is, the us, here, getty images, even

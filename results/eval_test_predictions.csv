@@ -1,0 +1,321 @@
+set,truth,pred,output
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""Douglas Anthony Ducey [ˈduːsi] (born April 9, 1964) is an American businessman and politician who is the 23rd and current governor of the U.S. State of Arizona."", which supports the claim.
+Verdict: SUPPORTED"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""A number of consistent techniques have evolved in volleyball, including spiking and blocking (because these plays are made above the top of the net, the vertical jump is an athletic skill emphasized in the sport) as well as passing, setting, and specialized player positi"", which supports the claim.
+Verdict: SUPPORTED"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""Born in Omaha, Buffett developed an interest in business and investing in his youth, eventually entering the Wharton School of the University of Pennsylvania in 1947 before transferring and graduating from University of Nebraska -- Lincoln."", which supports the claim.
+Verdict: SUPPORTED"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""Helena Bonham Carter, (born 26 May 1966) is an English actress."", which supports the claim.
+Verdict: SUPPORTED"
+fever,REFUTED,SUPPORTED,"Rationale: The evidence states ""Broadchurch is a British television crime drama broadcast on ITV."", which supports the claim.
+Verdict: SUPPORTED"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""Sarah Louise Palin ([ˈpeɪlᵻn] née Heath; born February 11, 1964) is an American politician, commentator, and author who served as the ninth Governor of Alaska from 2006 until her resignation in 2009."", which supports the claim.
+Verdict: SUPPORTED"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""A member of the Socialist Party of America and the Industrial Workers of the World, she campaigned for women 's suffrage, labor rights, socialism, antimilitarism, and other similar causes."", which supports the claim.
+Verdict: SUPPORTED"
+fever,REFUTED,REFUTED,"Rationale: The evidence states ""Trump 's father, Frederick, died when Trump was 13 years old."", which contradicts the claim.
+Verdict: REFUTED"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""Tyson retired from professional boxing in 2006, after being knocked out in consecutive matches against Danny Williams and Kevin McBride."", which supports the claim.
+Verdict: SUPPORTED"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""The film co-stars Forest Whitaker, Kimberly Elise, Nate Parker, Gina Ravera, Jermaine Williams and Jurnee Smollett."", which supports the claim.
+Verdict: SUPPORTED"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,REFUTED,REFUTED,"Rationale: The evidence states ""Yelp was founded in 2004 by former PayPal employees Russel Simmons and Jeremy Stoppelman."", which contradicts the claim.
+Verdict: REFUTED"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""`` Look at My Dab '' (also titled `` Bitch Dab '') is a song by American hip hop group Migos."", which supports the claim.
+Verdict: SUPPORTED"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""Hackman 's final film appearance to date was the romantic comedy Welcome to Mooseport in 2004, co-starring comedian Ray Romano."", which supports the claim.
+Verdict: SUPPORTED"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""Lisa Michelle Bonet (born November 16, 1967) is an American actress."", which supports the claim.
+Verdict: SUPPORTED"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""Arya Stark is a fictional character created by American author George R. R. Martin."", which supports the claim.
+Verdict: SUPPORTED"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""He had roles in the minor films From the Rough (2011) and The Apparition (2012), starred as James Ashford in the critically acclaimed period drama film Belle (2013), followed by roles in In Secret (2014) and Against the Sun (2014)."", which supports the claim.
+Verdict: SUPPORTED"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""After his death in 1972, in recognition of his achievements on and off the field, Robinson was posthumously awarded the Congressional Gold Medal and Presidential Medal of Freedom."", which supports the claim.
+Verdict: SUPPORTED"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,REFUTED,REFUTED,"Rationale: The evidence states ""San Francisco (initials SF) ([sæn_frənˈsɪskoʊ], Spanish for Saint Francis; Spanish: [san franˈsisko]), officially the City and County of San Francisco, is the cultural, commercial, and financial center of Northern California."", which contradicts the claim.
+Verdict: REFUTED"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""It was released as the album 's second single on September 20, 2011 through Walt Disney Records."", which supports the claim.
+Verdict: SUPPORTED"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""Dreyfuss won the Academy Award for Best Actor in 1977 for The Goodbye Girl, and was nominated in 1995 for Mr. Holland 's Opus."", which supports the claim.
+Verdict: SUPPORTED"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""Her debut album, 19, was released in 2008 to commercial and critical success."", which supports the claim.
+Verdict: SUPPORTED"
+fever,NOT ENOUGH INFO,NOT ENOUGH INFO,"Rationale: The evidence does not contain enough information to confirm or contradict the claim
+Verdict: NOT ENOUGH INFO"
+fever,SUPPORTED,SUPPORTED,"Rationale: The evidence states ""Matthew Gregory Kuchar (born June 21, 1978) is an American professional golfer who plays on the PGA Tour and formerly the Nationwide Tour."", which supports the claim.
+Verdict: SUPPORTED"
+fever,REFUTED,REFUTED,"Rationale: The evidence states ""The ongoing music scene of Austin motivated Nelson to return from retirement, performing frequently at the Armadillo World Headquarters."", which contradicts the claim.
+Verdict: REFUTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_original,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_cues,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,SUPPORTED,SUPPORTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: SUPPORTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"
+isot_no_style,REFUTED,REFUTED,"Rationale: No external evidence was retrieved, so this verdict rests only on the article text provided.
+Verdict: REFUTED"

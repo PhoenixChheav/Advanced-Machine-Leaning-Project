@@ -1,0 +1,13 @@
+146	real=146	fake=0	SAP had no editorial involvement in its creation or production.
+97	real=0	fake=97	Via: Breitbart News
+79	real=79	fake=0	The following statements were posted to the verified Twitter accounts of U.S. President Donald Trump, @realDonaldTrump and @POTUS. The opinions expressed are his own.
+42	real=42	fake=0	It was independently created by Reuters’ editorial staff and funded in part by SAP, which otherwise has no role in this coverage.
+38	real=0	fake=38	Tune in to the Alternate Current Radio Network (ACR) for another LIVE broadcast of The Boiler Room tonight 6:00 PM PST | 8:00 PM CST | 9:00 PM EST for this special broadcast.
+34	real=0	fake=34	Via: Daily Mail
+25	real=0	fake=25	Reference Links, for your consideration and research:
+24	real=0	fake=24	Featured image via Flickr
+23	real=0	fake=23	Via: FOX News
+22	real=0	fake=22	LISTEN TO THE SHOW IN THE PLAYER BELOW ENJOY!
+21	real=0	fake=21	Via: Daily Caller
+21	real=0	fake=21	Read more: Daily Mail
+20	real=0	fake=20	Tune in to the Alternate Current Radio Network (ACR) for another LIVE broadcast of The Boiler Room starting at 6 PM PST | 9 PM EST every Wednesday.
